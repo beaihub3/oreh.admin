@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OREH - Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="app-container" style="display: flex;">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1><i class="fa-solid fa-shield-halved"></i> <span>Oreh - Admin</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#dashboard" class="nav-link active"><i class="fa-solid fa-chart-pie"></i> <span>Dashboard</span></a></li>
+                <li><a href="#clientes" class="nav-link"><i class="fa-solid fa-users"></i> <span>Clientes</span></a></li>
+                <li><a href="#financeiro" class="nav-link"><i class="fa-solid fa-wallet"></i> <span>Financeiro</span></a></li>
+                <li><a href="#suporte" class="nav-link"><i class="fa-solid fa-headset"></i> <span>Suporte</span></a></li>
+                <li><a href="#afiliados" class="nav-link"><i class="fa-solid fa-handshake"></i> <span>Afiliados</span></a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div id="dashboard" class="page-content active">
+                <div class="page-header"><h2>Inicio</h2></div>
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <i class="fa-solid fa-users kpi-icon" style="background-color: #2980b9;"></i>
+                        <div class="kpi-info">  
+                            <span class="kpi-value">1,254</span>
+                            <span class="kpi-label">Total de Clientes</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <i class="fa-solid fa-dollar-sign kpi-icon" style="background-color: var(--success);"></i>
+                        <div class="kpi-info">
+                            <span class="kpi-value">R$ 15.780,50</span>
+                            <span class="kpi-label">Receita (Mês)</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <i class="fa-solid fa-handshake kpi-icon" style="background-color: var(--accent);"></i>
+                        <div class="kpi-info">
+                            <span class="kpi-value">8</span>
+                            <span class="kpi-label">Afiliados ativos</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card">
+                        <i class="fa-solid fa-headset kpi-icon" style="background-color: var(--danger);"></i>
+                        <div class="kpi-info">
+                            <span class="kpi-value">12</span>
+                            <span class="kpi-label">Incidentes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="clientes" class="page-content">
+                <div class="page-header">
+                    <h2>Gestão de Clientes</h2>
+                    <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> Adicionar Cliente</button>
+                </div>
+                <div class="admin-card">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Cliente</th>
+                                <th>Email</th>
+                                <th>Status</th>
+                                <th>Data de Cadastro</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>João Silva</td>
+                                <td>joao.silva@example.com</td>
+                                <td><span class="status-badge active">Ativo</span></td>
+                                <td>15/07/2025</td>
+                                <td class="actions">
+                                    <button class="btn-action edit" title="Editar"><i class="fa-solid fa-pencil"></i></button>
+                                    <button class="btn-action reset" title="Resetar Senha"><i class="fa-solid fa-key"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Maria Oliveira</td>
+                                <td>maria.o@example.com</td>
+                                <td><span class="status-badge inactive">Inativo</span></td>
+                                <td>02/05/2025</td>
+                                <td class="actions">
+                                   <button class="btn-action edit" title="Editar"><i class="fa-solid fa-pencil"></i></button>
+                                    <button class="btn-action reset" title="Resetar Senha"><i class="fa-solid fa-key"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="financeiro" class="page-content">
+                <div class="page-header"><h2>Visão Financeira</h2></div>
+                 <div class="admin-card">
+                    <h3>Movimentações Recentes</h3>
+                     <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Descrição</th>
+                                <th>Tipo</th>
+                                <th>Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>10/08/2025</td>
+                                <td>Assinatura Plano Pro - Cliente #1254</td>
+                                <td><span class="status-badge incoming">Entrada</span></td>
+                                <td>R$ 199,90</td>
+                            </tr>
+                            <tr>
+                                <td>09/08/2025</td>
+                                <td>Pagamento Comissão - Afiliado #8</td>
+                                <td><span class="status-badge outgoing">Saída</span></td>
+                                <td>- R$ 850,00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="suporte" class="page-content">
+                <div class="page-header"><h2>Relatórios de Suporte</h2></div>
+                <div class="ia-management-container">
+                    <div class="ia-card">
+                        <h3>Uso de Tokens de IA</h3>
+                         <div class="form-group">
+                            <label for="user-filter">Filtrar por Usuário</label>
+                            <select id="user-filter">
+                                <option>Todos os Usuários</option>
+                                <option>João Silva</option>
+                                <option>Maria Oliveira</option>
+                            </select>
+                        </div>
+                        <table class="admin-table">
+                           <thead><tr><th>Usuário</th><th>Tokens Usados</th><th>Custo Estimado</th></tr></thead>
+                           <tbody>
+                               <tr><td>Geral</td><td>1.250.000</td><td>R$ 62,50</td></tr>
+                               <tr><td>Média por Usuário</td><td>985</td><td>R$ 0,05</td></tr>
+                           </tbody>
+                        </table>
+                    </div>
+                    <div class="ia-card">
+                        <h3>Histórico de Logs de Erro</h3>
+                        <table class="admin-table">
+                            <thead><tr><th>Timestamp</th><th>Erro</th><th>Origem</th></tr></thead>
+                            <tbody>
+                                <tr><td>11/08/2025 01:45:10</td><td>API Connection Timeout</td><td>Módulo de Pagamento</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                     <div class="ia-card">
+                        <h3>Histórico de Versionamento</h3>
+                         <ul class="version-history">
+                             <li><strong>v1.2.1 (10/08/2025):</strong> Correção no fluxo de login.</li>
+                             <li><strong>v1.2.0 (05/08/2025):</strong> Lançamento do painel de afiliados.</li>
+                         </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="afiliados" class="page-content">
+                <div class="page-header">
+                    <h2>Gestão de Afiliados</h2>
+                    <button class="btn btn-primary" data-modal="addAffiliateModal"><i class="fa-solid fa-plus"></i> Novo Afiliado</button>
+                </div>
+                <div class="admin-card">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Afiliado</th>
+                                <th>Clientes Gerenciados</th>
+                                <th>Comissão</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Carlos Pereira</td>
+                                <td>27</td>
+                                <td>15%</td>
+                                <td class="actions">
+                                    <button class="btn-action edit" data-modal="editAffiliateModal" title="Editar"><i class="fa-solid fa-pencil"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Ana Costa</td>
+                                <td>15</td>
+                                <td>10%</td>
+                                <td class="actions">
+                                    <button class="btn-action edit" data-modal="editAffiliateModal" title="Editar"><i class="fa-solid fa-pencil"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="editAffiliateModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-header"><h3>Editar Afiliado</h3></div>
+            <form>
+                <div class="input-group">
+                    <label for="edit-affiliate-name">Nome</label>
+                    <input type="text" id="edit-affiliate-name" value="Carlos Pereira">
+                </div>
+                <div class="input-group">
+                    <label for="edit-affiliate-commission">Comissão (%)</label>
+                    <input type="number" id="edit-affiliate-commission" value="15">
+                </div>
+                 <div class="ia-card-footer">
+                    <button type="button" class="btn btn-secondary close-modal-btn">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <div id="addAffiliateModal" class="modal">
+         <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-header"><h3>Adicionar Novo Afiliado</h3></div>
+            <form>
+                <div class="input-group">
+                    <label for="add-affiliate-name">Nome</label>
+                    <input type="text" id="add-affiliate-name" placeholder="Nome completo do afiliado">
+                </div>
+                <div class="input-group">
+                    <label for="add-affiliate-email">Email</label>
+                    <input type="email" id="add-affiliate-email" placeholder="email@exemplo.com">
+                </div>
+                <div class="input-group">
+                    <label for="add-affiliate-commission">Comissão (%)</label>
+                    <input type="number" id="add-affiliate-commission" placeholder="10">
+                </div>
+                 <div class="ia-card-footer">
+                    <button type="button" class="btn btn-secondary close-modal-btn">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Cadastrar Afiliado</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script> </body>
+</html>

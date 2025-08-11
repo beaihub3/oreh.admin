@@ -1,0 +1,151 @@
+/* admin.css */
+
+/* PÁGINA DE DASHBOARD */
+.kpi-grid {
+    display: flex;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.kpi-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary);
+    transition: var(--transition);
+}
+
+.kpi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.kpi-icon {
+    font-size: 28px;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.kpi-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.kpi-label {
+    font-size: 15px;
+    color: var(--gray);
+}
+
+/* CARD PRINCIPAL E TABELAS */
+.admin-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    overflow-x: auto; /* Para rolagem em telas pequenas */
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.admin-table th, .admin-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.admin-table th {
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 14px;
+    text-transform: uppercase;
+    background-color: #f8f9fa;
+}
+
+.admin-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+    background-color: var(--light);
+}
+
+/* BADGES DE STATUS */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+    color: white;
+    text-transform: capitalize;
+}
+
+.status-badge.active { background-color: var(--success); }
+.status-badge.inactive { background-color: var(--gray); }
+.status-badge.incoming { background-color: #3498db; } /* Azul para entradas */
+.status-badge.outgoing { background-color: var(--danger); } /* Vermelho para saídas */
+
+
+/* BOTÕES DE AÇÃO NA TABELA */
+.admin-table .actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-action {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--gray);
+    transition: var(--transition);
+    padding: 5px;
+}
+
+.btn-action.edit:hover { color: var(--primary); }
+.btn-action.reset:hover { color: var(--accent); }
+.btn-action.delete:hover { color: var(--danger); }
+
+/* LISTA DE HISTÓRICO (PÁGINA DE SUPORTE) */
+.version-history {
+    list-style: none;
+    padding-left: 20px;
+}
+
+.version-history li {
+    position: relative;
+    padding: 8px 0 8px 25px;
+    border-left: 2px solid #e0e0e0;
+    font-size: 15px;
+}
+
+.version-history li::before {
+    content: ' ';
+    position: absolute;
+    left: -9px;
+    top: 14px;
+    width: 15px;
+    height: 15px;
+    background-color: var(--primary);
+    border-radius: 50%;
+    border: 3px solid white;
+}
